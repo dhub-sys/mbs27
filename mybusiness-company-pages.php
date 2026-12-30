@@ -2,7 +2,7 @@
 /**
  * Plugin Name: MyBusiness Company Pages
  * Description: WooCommerce-powered company pages on wildcard subdomains, with a secure frontend dashboard and GEMI document publishing.
- * Version: 4.11.30
+ * Version: 4.11.31
  * Author: MyBusiness.gr
  * Text Domain: mybusiness-company-pages
  * Requires at least: 6.4
@@ -11,7 +11,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'MBCP_VERSION', '4.11.30' );
+define( 'MBCP_VERSION', '4.11.31' );
 define( 'MBCP_FILE', __FILE__ );
 define( 'MBCP_DIR', plugin_dir_path( __FILE__ ) );
 define( 'MBCP_URL', plugin_dir_url( __FILE__ ) );

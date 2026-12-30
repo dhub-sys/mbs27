@@ -39,9 +39,14 @@ final class MBCP_Auth {
 		if ( ! $site || ! $secret || ! is_string( $token ) || '' === $token || strlen( $token ) > 2048 ) {
 			self::auth_redirect( 'security' );
 		}
+		$verify_body = array( 'secret' => $secret, 'response' => wp_unslash( $token ) );
+		$remote_ip   = sanitize_text_field( wp_unslash( $_SERVER['REMOTE_ADDR'] ?? '' ) );
+		if ( '' !== $remote_ip && false !== filter_var( $remote_ip, FILTER_VALIDATE_IP ) ) {
+			$verify_body['remoteip'] = $remote_ip;
+		}
 		$response = wp_remote_post( 'https://challenges.cloudflare.com/turnstile/v0/siteverify', array(
 			'timeout' => 10,
-			'body' => array( 'secret' => $secret, 'response' => wp_unslash( $token ) ),
+			'body' => $verify_body,
 		) );
 		if ( is_wp_error( $response ) || 200 !== wp_remote_retrieve_response_code( $response ) ) {
 			self::auth_redirect( 'security' );
