@@ -1,0 +1,21 @@
+.mbcp-public-members--cards {
+	display: grid;
+	grid-template-columns: repeat(var(--mbcp-member-columns, 3), minmax(0, 1fr));
+	gap: 18px;
+}
+
+.mbcp-member-item {
+	padding: 20px;
+	border: 1px solid rgba(127, 127, 127, .2);
+	border-radius: 10px;
+}
+
+.mbcp-member-item h3 { margin: 0; }
+.mbcp-member-item p { margin: .45em 0; }
+.mbcp-member-item span { font-size: .82em; opacity: .72; }
+.mbcp-public-members--list { display: grid; gap: 0; }
+.mbcp-public-members--list .mbcp-member-item { padding: 14px 0; border-width: 0 0 1px; border-radius: 0; }
+
+@media (max-width: 760px) {
+	.mbcp-public-members--cards { grid-template-columns: 1fr; }
+}

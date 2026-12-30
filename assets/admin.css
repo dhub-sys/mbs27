@@ -1,0 +1,225 @@
+.mbcp-admin-home{max-width:1180px;margin-top:30px;color:#13221f}.mbcp-admin-home *{box-sizing:border-box}.mbcp-admin-hero{position:relative;overflow:hidden;min-height:310px;padding:48px;border-radius:24px;display:flex;align-items:center;justify-content:space-between;background:radial-gradient(circle at 82% 15%,rgba(201,242,105,.34),transparent 250px),linear-gradient(135deg,#102d27,#075f50);color:#fff;box-shadow:0 22px 55px rgba(12,65,54,.18)}.mbcp-admin-hero>div:first-child{position:relative;z-index:1;max-width:680px}.mbcp-admin-hero span{color:#c9f269;font-size:11px;font-weight:800;letter-spacing:.14em}.mbcp-admin-hero h1{margin:14px 0;color:#fff;font-size:44px;line-height:1.02;letter-spacing:-.04em}.mbcp-admin-hero p{max-width:630px;color:#c7d8d4;font-size:15px}.mbcp-admin-actions{display:flex;gap:10px;margin-top:25px}.mbcp-admin-home .button{height:auto;padding:9px 16px;border-radius:9px;font-weight:650}.mbcp-admin-home .button-primary{border-color:#c9f269;background:#c9f269;color:#173129}.mbcp-admin-home .button-primary:hover{border-color:#dcff88;background:#dcff88;color:#173129}.mbcp-admin-mark{width:135px;height:135px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.19);border-radius:34px;background:rgba(255,255,255,.1);box-shadow:inset 0 0 35px rgba(255,255,255,.06);font-size:70px;font-weight:900;color:#c9f269;transform:rotate(6deg)}.mbcp-admin-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}.mbcp-admin-stats a{padding:24px;border:1px solid #e0e8e5;border-radius:18px;background:#fff;color:#13221f;text-decoration:none;box-shadow:0 8px 25px rgba(28,61,53,.05);transition:.18s ease}.mbcp-admin-stats a:hover{border-color:#9fd5c7;transform:translateY(-2px)}.mbcp-admin-stats span,.mbcp-admin-stats small{display:block;color:#71817d}.mbcp-admin-stats span{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}.mbcp-admin-stats strong{display:block;margin:8px 0;font-size:33px}.mbcp-admin-stats small{font-size:11px}.mbcp-admin-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px;margin-top:16px}.mbcp-admin-grid section{padding:28px;border:1px solid #e0e8e5;border-radius:18px;background:#fff;box-shadow:0 8px 25px rgba(28,61,53,.05)}.mbcp-admin-grid h2{margin:0 0 20px;font-size:20px}.mbcp-admin-grid h3{font-size:13px}.mbcp-admin-grid p{color:#71817d}.mbcp-admin-grid ol{margin:0;display:grid;gap:8px}.mbcp-admin-grid li{display:flex;align-items:center;gap:13px;margin:0;padding:12px;border-radius:12px;background:#f5f8f7}.mbcp-admin-grid li>i{width:31px;height:31px;display:grid;place-items:center;border-radius:9px;background:#e6ecea;color:#657570;font-style:normal;font-weight:800}.mbcp-admin-grid li.is-done>i{background:#e3f6f0;color:#087c68}.mbcp-admin-grid li div{display:flex;flex-direction:column}.mbcp-admin-grid li strong{font-size:12px}.mbcp-admin-grid li small{color:#7a8985;font-size:10px}.mbcp-admin-grid hr{margin:25px 0;border:0;border-top:1px solid #e0e8e5}.mbcp-admin-grid code{display:block;padding:12px;border-radius:9px;background:#f1f5f4}@media(max-width:850px){.mbcp-admin-hero{padding:32px}.mbcp-admin-mark{display:none}.mbcp-admin-hero h1{font-size:36px}.mbcp-admin-stats,.mbcp-admin-grid{grid-template-columns:1fr}}@media(max-width:520px){.mbcp-admin-home{margin-right:10px}.mbcp-admin-hero{padding:25px;border-radius:18px}.mbcp-admin-hero h1{font-size:30px}.mbcp-admin-actions{flex-direction:column}.mbcp-admin-actions .button{text-align:center}}
+/* Ticket administration */
+.mbcp-ticket-admin{max-width:1250px}.mbcp-ticket-admin>p{color:#64748b}.mbcp-ticket-filters{display:flex;gap:8px;margin:20px 0}.mbcp-ticket-filters a{padding:7px 12px;border:1px solid #d9e1ec;border-radius:8px;background:#fff;text-decoration:none}.mbcp-ticket-status{display:inline-flex;padding:5px 9px;border-radius:999px;font-size:11px;font-weight:700}.mbcp-ticket-status--open{background:#e7f7ef;color:#08734e}.mbcp-ticket-status--in_progress{background:#fff2d8;color:#8e5b00}.mbcp-ticket-status--closed{background:#edf0f5;color:#626d80}.mbcp-ticket-admin-head{display:flex;align-items:center;justify-content:space-between;gap:25px;margin:22px 0;padding:25px;border:1px solid #dfe5ee;border-radius:14px;background:#fff}.mbcp-ticket-admin-head span{color:#276be8;font-weight:750}.mbcp-ticket-admin-head h1{margin:5px 0}.mbcp-ticket-admin-head p{margin:0;color:#64748b}.mbcp-ticket-admin-head form{display:flex;gap:8px}.mbcp-ticket-admin-head select{min-width:150px}.mbcp-ticket-admin-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(280px,.7fr);gap:18px}.mbcp-ticket-thread,.mbcp-ticket-admin-grid>aside{padding:22px;border:1px solid #dfe5ee;border-radius:14px;background:#fff}.mbcp-ticket-thread{display:grid;gap:14px}.mbcp-ticket-thread article{max-width:82%;padding:15px;border-radius:12px;background:#f4f7fb}.mbcp-ticket-thread article.is-customer{justify-self:start}.mbcp-ticket-thread article.is-admin{justify-self:end;background:#e7f0ff}.mbcp-ticket-thread article header{display:flex;justify-content:space-between;gap:20px;margin-bottom:8px}.mbcp-ticket-thread article time{color:#64748b;font-size:11px}.mbcp-ticket-thread article div{line-height:1.65}.mbcp-ticket-admin-grid aside textarea{width:100%;margin:10px 0}.mbcp-ticket-admin-grid aside .button{width:100%}.mbcp-ticket-admin-grid aside p{color:#64748b;font-size:11px;line-height:1.5}@media(max-width:850px){.mbcp-ticket-admin-grid{grid-template-columns:1fr}.mbcp-ticket-admin-head{align-items:flex-start;flex-direction:column}.mbcp-ticket-thread article{max-width:95%}}
+
+/* Friendly support conversation for administrators */
+.mbcp-ticket-back{display:inline-flex;margin-top:8px;text-decoration:none;font-weight:650}
+.mbcp-ticket-admin-head form{align-items:flex-end;flex-wrap:wrap}
+.mbcp-ticket-admin-head form label{width:100%;color:#64748b;font-size:11px;font-weight:700}
+.mbcp-ticket-admin-grid{align-items:start}
+.mbcp-ticket-thread{display:block;overflow:hidden;padding:0}
+.mbcp-ticket-thread-head{padding:17px 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #dfe5ee;background:#f9fbfe}
+.mbcp-ticket-thread-head>div{display:flex;align-items:baseline;gap:10px}
+.mbcp-ticket-thread-head strong{font-size:15px}.mbcp-ticket-thread-head span{color:#64748b;font-size:11px}
+.mbcp-ticket-admin-messages{max-height:650px;overflow-y:auto;display:block;background:#fff;scroll-behavior:smooth}
+.mbcp-ticket-admin-messages .mbcp-ticket-message{width:100%;max-width:none;margin:0;display:grid;grid-template-columns:46px minmax(0,1fr);gap:14px;align-items:start;padding:20px;border:0;border-bottom:1px solid #dfe5ee;border-radius:0;background:#fff}
+.mbcp-ticket-admin-messages .mbcp-ticket-message.is-admin{border-left:3px solid #2271b1;background:#f5f9ff}
+.mbcp-ticket-admin-messages .mbcp-ticket-message.is-pending{opacity:.58}
+.mbcp-ticket-admin-messages .mbcp-message-avatar{width:44px;height:44px;display:block;overflow:hidden;border:1px solid #d7e0ec;border-radius:50%;background:#eef2f7}
+.mbcp-ticket-admin-messages .mbcp-message-avatar img{width:100%!important;height:100%!important;display:block;object-fit:cover;border-radius:50%}
+.mbcp-ticket-admin-messages .mbcp-message-content{min-width:0}
+.mbcp-ticket-admin-messages .mbcp-message-content>header{margin:0 0 9px;display:flex;align-items:flex-start;justify-content:space-between;gap:18px}
+.mbcp-ticket-admin-messages .mbcp-message-content>header>div{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.mbcp-ticket-admin-messages .mbcp-message-actions{display:flex;align-items:center;justify-content:flex-end;gap:9px;line-height:1}.mbcp-message-delete{padding:3px 7px;border:1px solid #e5b8b8;border-radius:6px;background:#fff;color:#b42323;font-size:9px;line-height:1.4;cursor:pointer}.mbcp-message-delete:hover{border-color:#c73b3b;background:#fff2f2}.mbcp-message-delete:disabled{opacity:.45;cursor:wait}
+.mbcp-ticket-admin-messages .mbcp-message-content header strong{font-size:13px}.mbcp-ticket-admin-messages .mbcp-message-content header span{padding:3px 7px;border-radius:999px;background:#edf1f6;color:#64748b;font-size:10px;font-weight:700}.mbcp-ticket-admin-messages .is-admin .mbcp-message-content header span{background:#dcecff;color:#1764a0}
+.mbcp-ticket-admin-messages .mbcp-message-content header time{color:#64748b;font-size:11px;white-space:nowrap}.mbcp-ticket-admin-messages .mbcp-message-content p{margin:0;font-size:13px;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere}
+.mbcp-ticket-admin-grid>aside{position:sticky;top:45px;padding:22px}.mbcp-ticket-admin-grid aside label{display:grid;gap:5px}.mbcp-ticket-admin-grid aside label span{color:#64748b;font-size:11px;font-weight:400}.mbcp-ticket-admin-grid aside textarea{min-height:170px;padding:12px;border-color:#cfd8e5;border-radius:8px;line-height:1.55;resize:vertical}.mbcp-ticket-admin-grid aside textarea:focus{border-color:#2271b1;box-shadow:0 0 0 2px rgba(34,113,177,.12);outline:0}
+.mbcp-ticket-live-error{margin:0 0 10px;padding:9px 11px;border-left:3px solid #d63638;background:#fff0f0;color:#8a2424}
+@media(max-width:850px){.mbcp-ticket-admin-grid>aside{position:static}.mbcp-ticket-admin-messages .mbcp-ticket-message{grid-template-columns:38px minmax(0,1fr);gap:11px;padding:16px}.mbcp-ticket-admin-messages .mbcp-message-avatar{width:38px;height:38px}}
+
+/* Responsive support workspace and live notifications */
+[data-mbcp-ticket-unread][hidden]{display:none!important}
+.mbcp-notification-settings{width:min(760px,100%);margin:0 0 9px;border-collapse:separate;border-spacing:0;border:1px solid #dce3ec;border-radius:10px;overflow:hidden}.mbcp-notification-settings th,.mbcp-notification-settings td{padding:11px 13px;border:0;border-bottom:1px solid #e5eaf1;text-align:left}.mbcp-notification-settings th{background:#f5f8fc;color:#56657a;font-size:11px}.mbcp-notification-settings tbody tr:last-child td{border-bottom:0}.mbcp-notification-settings td:first-child{font-weight:650}.mbcp-notification-settings label{white-space:nowrap}
+.mbcp-support-identity-setting{display:flex;align-items:flex-start;gap:18px}.mbcp-support-identity-setting>img{width:80px;height:80px;border:1px solid #d8e0eb;border-radius:50%;background:#eef2f6;object-fit:cover}.mbcp-support-identity-setting>div{display:grid;gap:7px}.mbcp-support-identity-setting input.regular-text{display:block;margin-top:5px}
+.mbcp-ticket-admin{width:100%;min-width:0}.mbcp-ticket-admin *{box-sizing:border-box}.mbcp-ticket-page-title{display:flex;align-items:center;justify-content:space-between;gap:20px}.mbcp-ticket-page-title>div>span{color:#276be8;font-size:10px;font-weight:800;letter-spacing:.12em}.mbcp-ticket-page-title h1{margin:5px 0}.mbcp-ticket-page-title p{margin:0;color:#64748b}.mbcp-ticket-table-wrap{max-width:100%;overflow-x:auto;border-radius:10px}.mbcp-ticket-table-wrap tr.is-unread td{background:#f3f8ff;font-weight:600}.mbcp-unread-dot{width:8px;height:8px;margin-left:7px;display:inline-block;border-radius:50%;background:#e53935;box-shadow:0 0 0 3px rgba(229,57,53,.12)}
+.mbcp-ticket-admin-grid,.mbcp-ticket-thread,.mbcp-ticket-admin-messages,.mbcp-ticket-message,.mbcp-message-content{min-width:0;max-width:100%}.mbcp-ticket-admin-messages{overflow-x:hidden}.mbcp-ticket-admin-messages .mbcp-ticket-message{justify-self:stretch!important}.mbcp-ticket-admin-head>div{min-width:0}.mbcp-ticket-admin-head h1,.mbcp-ticket-admin-head p,.mbcp-message-content p{overflow-wrap:anywhere;word-break:break-word}.mbcp-message-content>header{min-width:0}.mbcp-message-content>header>div{min-width:0}.mbcp-message-content header time{flex:0 1 auto;white-space:normal;text-align:right}
+.mbcp-ticket-toast{position:fixed;z-index:100000;right:22px;bottom:22px;width:min(390px,calc(100vw - 32px));padding:16px 18px;display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;border:1px solid #bfd4f2;border-radius:13px;background:#fff;color:#17243a;text-decoration:none;box-shadow:0 18px 55px rgba(25,51,91,.2);animation:mbcp-toast-in .22s ease}.mbcp-ticket-toast>i{width:36px;height:36px;display:grid;place-items:center;border-radius:10px;background:#eaf3ff;color:#1766d0;font-size:18px;font-style:normal}.mbcp-ticket-toast strong,.mbcp-ticket-toast span{display:block}.mbcp-ticket-toast span{margin-top:3px;color:#607089;font-size:11px}.mbcp-ticket-toast.is-leaving{opacity:0;transform:translateY(8px);transition:.2s ease}@keyframes mbcp-toast-in{from{opacity:0;transform:translateY(10px)}}
+@media(max-width:1200px){.mbcp-ticket-admin-grid{grid-template-columns:1fr}.mbcp-ticket-admin-grid>aside{position:static}.mbcp-ticket-admin-head{align-items:flex-start;flex-direction:column}.mbcp-ticket-admin-head form{width:100%}.mbcp-ticket-admin-head form select{flex:1}.mbcp-ticket-admin-messages .mbcp-ticket-message{width:100%;max-width:none}}
+@media(max-width:600px){.mbcp-ticket-page-title{align-items:flex-start;flex-direction:column}.mbcp-ticket-admin-head{padding:18px}.mbcp-ticket-admin-head form{display:grid;grid-template-columns:1fr}.mbcp-ticket-admin-head form label{width:auto}.mbcp-ticket-filters{max-width:100%;overflow-x:auto}.mbcp-ticket-thread-head{align-items:flex-start;gap:10px}.mbcp-ticket-thread-head>div{display:grid}.mbcp-ticket-admin-messages .mbcp-message-content>header{display:block}.mbcp-ticket-admin-messages .mbcp-message-actions{margin-top:6px;justify-content:flex-start}.mbcp-ticket-admin-messages .mbcp-message-content header time{display:block;text-align:left}.mbcp-support-identity-setting{flex-direction:column}.mbcp-notification-settings{display:block;overflow-x:auto}.mbcp-ticket-toast{right:16px;bottom:16px}}
+
+/* Customer administration */
+.mbcp-customers-admin{max-width:1280px}.mbcp-customers-admin *{box-sizing:border-box}.mbcp-customers-head{margin:24px 0 20px;padding:25px 28px;border:1px solid #dfe6ee;border-radius:16px;background:#fff}.mbcp-customers-head span{color:#276be8;font-size:10px;font-weight:800;letter-spacing:.13em}.mbcp-customers-head h1{margin:6px 0}.mbcp-customers-head p{margin:0;color:#65758a}.mbcp-customers-admin .nav-tab-wrapper{margin-bottom:18px}.mbcp-customers-admin .nav-tab span{display:inline-grid;min-width:22px;height:22px;margin-left:5px;padding:0 6px;place-items:center;border-radius:999px;background:#e8eef7;font-size:10px}.mbcp-customer-list{display:grid;gap:14px}.mbcp-customer-card{overflow:hidden;border:1px solid #dfe6ee;border-radius:15px;background:#fff;box-shadow:0 7px 24px rgba(31,54,86,.045)}.mbcp-customer-card>header{padding:20px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px;border-bottom:1px solid #e8edf3}.mbcp-customer-identity{display:flex;align-items:center;gap:13px;min-width:0}.mbcp-customer-identity img{border-radius:50%}.mbcp-customer-identity h2{margin:0 0 3px;font-size:16px}.mbcp-customer-identity a,.mbcp-customer-identity small{display:block}.mbcp-customer-identity small{margin-top:4px;color:#748196;font-size:10px}.mbcp-customer-state{padding:6px 10px;border-radius:999px;font-size:10px;font-weight:800}.mbcp-customer-state.is-active{background:#e5f7ef;color:#08734e}.mbcp-customer-state.is-inactive{background:#edf0f4;color:#697487}.mbcp-customer-facts{padding:18px 22px;display:grid;grid-template-columns:1.35fr 1.25fr repeat(3,.8fr);gap:14px}.mbcp-customer-facts>div{min-width:0;padding:12px;border:1px solid #e5eaf1;border-radius:10px;background:#fafbfd}.mbcp-customer-facts small,.mbcp-customer-facts strong,.mbcp-customer-facts span{display:block}.mbcp-customer-facts small{color:#748196;font-size:9px;font-weight:750;text-transform:uppercase;letter-spacing:.06em}.mbcp-customer-facts strong{margin-top:5px;font-size:12px;overflow-wrap:anywhere}.mbcp-customer-facts span{margin-top:4px;color:#66748a;font-size:10px}.mbcp-customer-card>footer{padding:0 22px 20px}.mbcp-customer-card>footer>details{margin-top:14px}.mbcp-customer-card summary{cursor:pointer;color:#2271b1;font-weight:700}.mbcp-customer-orders{max-width:100%;margin-top:12px;overflow-x:auto;border:1px solid #e0e6ef;border-radius:10px}.mbcp-customer-orders table{width:100%;border-collapse:collapse}.mbcp-customer-orders th,.mbcp-customer-orders td{padding:10px 12px;border-bottom:1px solid #e7ebf1;text-align:left;white-space:nowrap}.mbcp-customer-orders th{background:#f4f7fb;color:#65748a;font-size:10px}.mbcp-customer-orders tr:last-child td{border-bottom:0}.mbcp-customer-empty{padding:50px;border:1px dashed #cfd8e5;border-radius:14px;background:#fff;color:#6b788b;text-align:center}@media(max-width:1050px){.mbcp-customer-facts{grid-template-columns:repeat(2,1fr)}}@media(max-width:650px){.mbcp-customer-card>header{align-items:flex-start;flex-direction:column}.mbcp-customer-facts{grid-template-columns:1fr}.mbcp-customers-head{padding:20px}.mbcp-customer-card>header,.mbcp-customer-facts,.mbcp-customer-card>footer{padding-left:15px;padding-right:15px}}
+.mbcp-demo-setting-grid{margin-top:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.mbcp-demo-setting-grid label{display:flex;flex-direction:column;gap:6px;font-weight:600}.mbcp-demo-setting-grid input{width:100%}.mbcp-demo-admin table td a{display:block;margin-bottom:4px}.mbcp-demo-entry-link{max-width:1050px;padding:14px 16px;border:1px solid #c9d8ef;border-radius:8px;background:#fff}.mbcp-demo-entry-link code{display:inline-block;margin:0 8px;padding:5px 8px}.mbcp-demo-entry-link .button{vertical-align:middle}
+
+/* 4.11.0: εργαλεία υποστήριξης (αναζήτηση, πλήθος ανά κατάσταση, μαζική διαγραφή, push, στοιχεία πελάτη). */
+.mbcp-ticket-title-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.mbcp-ticket-toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px}
+.mbcp-ticket-toolbar .mbcp-ticket-filters{margin:0}
+.mbcp-ticket-filters a.is-active{background:#3a83f7;border-color:#3a83f7;color:#fff}
+.mbcp-ticket-filters a b{margin-left:4px;padding:1px 7px;border-radius:99px;background:rgba(0,0,0,.08);font-size:11px}
+.mbcp-ticket-search{display:flex;gap:6px}.mbcp-ticket-search input[type=search]{min-width:260px}
+.mbcp-ticket-admin .check-column{width:32px}
+.mbcp-ticket-type{display:inline-block;padding:2px 8px;border-radius:99px;font-size:11px;font-weight:700}
+.mbcp-ticket-type--refund{background:#fff1e6;color:#a4501a}
+.mbcp-ticket-bulk{display:flex;flex-wrap:wrap;align-items:flex-start;gap:14px;margin:14px 0 0}
+.mbcp-ticket-bulk details{max-width:560px;padding:10px 14px;border:1px solid #efc8ce;border-radius:8px;background:#fff8f8}
+.mbcp-ticket-bulk summary{cursor:pointer;color:#b13a47;font-weight:700}
+.mbcp-ticket-bulk details label{display:block;margin:8px 0}
+.mbcp-ticket-view-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.mbcp-ticket-customer{margin-top:18px;padding:16px;border:1px solid #e3e7ef;border-radius:10px;background:#fff}
+.mbcp-ticket-customer h2{margin:0 0 10px;font-size:15px}.mbcp-ticket-customer h3{margin:14px 0 6px;font-size:13px}
+.mbcp-ticket-customer dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:5px 12px;font-size:13px}
+.mbcp-ticket-customer dt{color:#667085}.mbcp-ticket-customer dd{margin:0;overflow-wrap:anywhere}
+.mbcp-ticket-customer ul{margin:0;padding-left:18px;font-size:13px}.mbcp-ticket-customer li small{color:#667085}
+.mbcp-ticket-customer-links{margin:12px 0 0;font-size:13px}
+@media(max-width:782px){.mbcp-ticket-search,.mbcp-ticket-search input[type=search]{width:100%;min-width:0}}
+
+/* 4.11.0: εμφανείς ειδοποιήσεις υποστήριξης σε στοίβα, πάνω δεξιά, μέχρι να κλείσουν. */
+.mbcp-ticket-toasts{position:fixed;z-index:100001;top:46px;right:20px;width:min(420px,calc(100vw - 32px));display:grid;gap:10px;pointer-events:none}
+.mbcp-ticket-toasts .mbcp-ticket-toast{position:relative;inset:auto;width:auto;padding:16px 18px 14px;display:grid;grid-template-columns:42px minmax(0,1fr);gap:14px;border:0;border-left:5px solid #3a83f7;border-radius:12px;background:#fff;color:#17243a;box-shadow:0 22px 60px rgba(17,40,80,.28),0 0 0 1px rgba(58,131,247,.18);pointer-events:auto;animation:mbcp-toast-drop .35s cubic-bezier(.2,.9,.3,1.2)}
+.mbcp-ticket-toasts .mbcp-ticket-toast>i{width:42px;height:42px;display:grid;place-items:center;border-radius:50%;background:#3a83f7;color:#fff;font-style:normal;animation:mbcp-toast-pulse 1.6s ease-out 3}
+.mbcp-ticket-toasts .mbcp-ticket-toast small{display:block;color:#3a83f7;font-size:12px;font-weight:800}
+.mbcp-ticket-toasts .mbcp-ticket-toast strong{display:block;margin:3px 0 4px;font-size:15px;line-height:1.35}
+.mbcp-ticket-toasts .mbcp-ticket-toast span{display:block;color:#4b5a72;font-size:13px;line-height:1.5}
+.mbcp-ticket-toast-actions{display:flex;gap:8px;margin-top:10px}
+.mbcp-ticket-toast-actions a{padding:7px 12px;border-radius:7px;background:#3a83f7;color:#fff!important;font-size:12px;font-weight:700;text-decoration:none}
+.mbcp-ticket-toast-actions a:hover{background:#176be9}
+.mbcp-ticket-toast-actions button{padding:7px 12px;border:1px solid #d5dce8;border-radius:7px;background:#fff;color:#4b5a72;font:inherit;font-size:12px;cursor:pointer}
+.mbcp-ticket-toasts .mbcp-ticket-toast.is-leaving{opacity:0;transform:translateX(24px);transition:.22s}
+@keyframes mbcp-toast-drop{from{opacity:0;transform:translateY(-14px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes mbcp-toast-pulse{0%{box-shadow:0 0 0 0 rgba(58,131,247,.55)}100%{box-shadow:0 0 0 16px rgba(58,131,247,0)}}
+@media(max-width:600px){.mbcp-ticket-toasts{top:auto;bottom:16px;right:16px}}
+@media(prefers-reduced-motion:reduce){.mbcp-ticket-toasts .mbcp-ticket-toast,.mbcp-ticket-toasts .mbcp-ticket-toast>i{animation:none}}
+/* 4.11.0: ενιαία ομάδα χειριστηρίων ειδοποιήσεων (push, ήχος, δοκιμή). */
+.mbcp-notify-controls{height:40px;display:inline-flex;align-items:stretch;border:1px solid #d5dce8;border-radius:10px;background:#fff;box-shadow:0 1px 2px rgba(16,24,40,.05);overflow:hidden;position:relative}
+.mbcp-notify-controls button,.mbcp-notify-controls select{margin:0;border:0;background:transparent;font:inherit;font-size:13px;color:#344054;cursor:pointer;box-shadow:none;outline-offset:-3px}
+.mbcp-notify-push{display:inline-flex;align-items:center;gap:8px;padding:0 14px;font-weight:600}
+.mbcp-notify-push:hover,.mbcp-notify-test:hover,.mbcp-notify-sound:hover{background:#f5f8ff}
+.mbcp-notify-push[data-state=on]{color:#137a46}
+.mbcp-notify-push[data-state=on] svg{color:#1c9b5b}
+.mbcp-notify-push[data-state=on]::before{content:"";width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.2);order:-1}
+.mbcp-notify-push[data-state=denied],.mbcp-notify-push[data-state=unsupported]{color:#98a2b3;cursor:help}
+.mbcp-notify-divider{width:1px;margin:8px 0;background:#e4e7ec}
+.mbcp-notify-sound{display:inline-flex;align-items:center;gap:6px;padding:0 4px 0 12px;color:#667085;cursor:pointer}
+.mbcp-notify-sound select{height:100%;min-height:0;padding:0 26px 0 2px;background-position:right 4px center;line-height:38px}
+.mbcp-notify-test{width:40px;display:grid;place-items:center;border-left:1px solid #e4e7ec!important;color:#3a83f7!important}
+.mbcp-notify-test:active{background:#e8f0ff}
+.mbcp-notify-locked{display:none;position:absolute;top:calc(100% + 6px);right:0;white-space:nowrap;padding:5px 9px;border-radius:6px;background:#1d2939;color:#fff;font-size:11px;z-index:5}
+.mbcp-audio-locked .mbcp-notify-locked{display:block}
+.mbcp-ticket-title-actions{gap:10px}
+.mbcp-ticket-title-actions>.button{height:40px;display:inline-flex;align-items:center;border-radius:10px;padding:0 16px}
+.mbcp-ticket-notice{margin:12px 0!important}
+.mbcp-sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* 4.11.1: συνομιλία σε μορφή chat (πελάτης και υποστήριξη). */
+[data-mbcp-ticket-thread]{display:flex!important;flex-direction:column!important;gap:10px!important;padding:16px!important;background:#f5f7fb!important}
+[data-mbcp-ticket-thread] .mbcp-ticket-message{width:auto!important;max-width:min(82%,680px)!important;align-self:flex-start!important;justify-self:auto!important;display:grid!important;grid-template-columns:32px minmax(0,1fr)!important;gap:8px!important;align-items:end!important;padding:0!important;margin:0!important;border:0!important;background:transparent!important;box-shadow:none!important}
+[data-mbcp-ticket-thread] .mbcp-ticket-message.is-own{align-self:flex-end!important;grid-template-columns:minmax(0,1fr) 32px!important}
+[data-mbcp-ticket-thread] .mbcp-ticket-message.is-own .mbcp-message-avatar{order:2}
+[data-mbcp-ticket-thread] .mbcp-message-avatar,[data-mbcp-ticket-thread] .mbcp-message-avatar img{width:32px!important;height:32px!important;border-radius:50%!important;object-fit:cover}
+[data-mbcp-ticket-thread] .mbcp-message-content{min-width:0;padding:9px 13px 10px!important;border:1px solid #e1e6ef!important;border-radius:14px 14px 14px 4px!important;background:#fff!important;box-shadow:0 1px 2px rgba(16,24,40,.05)!important}
+[data-mbcp-ticket-thread] .is-own .mbcp-message-content{border-color:#3a83f7!important;border-radius:14px 14px 4px 14px!important;background:#3a83f7!important}
+[data-mbcp-ticket-thread] .mbcp-message-content header{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;margin:0 0 3px!important;padding:0!important;border:0!important}
+[data-mbcp-ticket-thread] .mbcp-message-content header>div{display:flex;align-items:center;gap:6px;min-width:0}
+[data-mbcp-ticket-thread] .mbcp-message-content header strong{color:#1d2939!important;font-size:12px!important;font-weight:700}
+[data-mbcp-ticket-thread] .mbcp-message-content header span{padding:1px 6px!important;border-radius:99px!important;background:#eef2f8!important;color:#667085!important;font-size:10px!important}
+[data-mbcp-ticket-thread] .mbcp-message-content time{color:#98a2b3!important;font-size:11px!important}
+[data-mbcp-ticket-thread] .is-own .mbcp-message-content header strong,[data-mbcp-ticket-thread] .is-own .mbcp-message-content time{color:rgba(255,255,255,.85)!important}
+[data-mbcp-ticket-thread] .mbcp-message-content p{margin:0!important;color:#1d2939!important;font-size:14px!important;line-height:1.55!important;white-space:pre-wrap;overflow-wrap:anywhere}
+[data-mbcp-ticket-thread] .is-own .mbcp-message-content p{color:#fff!important}
+[data-mbcp-ticket-thread] .mbcp-message-actions{display:flex;align-items:center;gap:6px}
+[data-mbcp-ticket-thread] .mbcp-message-delete{width:18px;height:18px;padding:0!important;display:grid;place-items:center;border:0!important;border-radius:50%;background:transparent!important;color:inherit!important;opacity:.45;font-size:14px!important;line-height:1;cursor:pointer}
+[data-mbcp-ticket-thread] .mbcp-message-delete:hover{opacity:1;background:rgba(0,0,0,.08)!important}
+[data-mbcp-ticket-thread] .is-pending{opacity:.6}
+.mbcp-chat-day{align-self:center;margin:6px 0}.mbcp-chat-day span{display:inline-block;padding:3px 10px;border-radius:99px;background:#e6ebf3;color:#5d6a80;font-size:11px;font-weight:700}
+.mbcp-chat-receipt{align-self:flex-end;margin:-4px 42px 0 0;color:#98a2b3;font-size:11px}.mbcp-chat-receipt.is-read{color:#3a83f7}
+.mbcp-chat-loading{align-self:center;margin:30px 0;color:#98a2b3;font-size:13px}
+/* 4.11.1: inbox δύο στηλών στην υποστήριξη (wp-admin και Support Control). */
+.mbcp-inbox{--mbcp-inbox-top:46px;--mbcp-inbox-h:calc(100vh - 150px);max-width:none!important}
+body.mbcp-support-admin-body .mbcp-inbox{--mbcp-inbox-top:84px;--mbcp-inbox-h:calc(100vh - 190px)}
+.mbcp-inbox .mbcp-ticket-page-title{margin-bottom:14px}
+.mbcp-inbox-grid{display:grid;grid-template-columns:minmax(320px,410px) minmax(0,1fr);gap:16px;align-items:start}
+.mbcp-inbox-list,.mbcp-inbox-panel{position:sticky;top:var(--mbcp-inbox-top);height:var(--mbcp-inbox-h);min-height:460px;display:flex;flex-direction:column;overflow:hidden;border:1px solid #e1e6ef;border-radius:14px;background:#fff;box-shadow:0 1px 3px rgba(16,24,40,.05)}
+.mbcp-inbox-tools{padding:12px;display:grid;gap:10px;border-bottom:1px solid #eef1f6}
+.mbcp-inbox-search{display:flex;gap:6px}.mbcp-inbox-search input{flex:1;min-width:0;min-height:36px;border-radius:8px}
+.mbcp-inbox .mbcp-ticket-filters{display:flex;flex-wrap:wrap;gap:6px;margin:0;overflow:visible}
+.mbcp-inbox .mbcp-ticket-filters a{padding:5px 10px;border-radius:99px;font-size:12px}
+.mbcp-inbox-select-all{color:#667085;font-size:12px}
+.mbcp-inbox-cards{flex:1;overflow-y:auto}
+.mbcp-inbox-empty{padding:30px 16px;color:#98a2b3;text-align:center}
+.mbcp-inbox-card{position:relative;display:grid;grid-template-columns:22px minmax(0,1fr);align-items:start;gap:4px;padding:12px 12px 12px 10px;border-bottom:1px solid #f0f2f6;border-left:3px solid transparent}
+.mbcp-inbox-card:hover{background:#f8faff}
+.mbcp-inbox-card.is-active{background:#eef4ff;border-left-color:#3a83f7}
+.mbcp-inbox-card>input{margin:12px 0 0!important}
+.mbcp-inbox-link{display:grid;grid-template-columns:40px minmax(0,1fr);gap:10px;color:inherit!important;text-decoration:none!important;box-shadow:none!important}
+.mbcp-inbox-avatar{width:40px;height:40px;border-radius:50%;object-fit:cover;background:#eef2f8}
+.mbcp-inbox-body{display:grid;gap:2px;min-width:0}
+.mbcp-inbox-row{display:flex;justify-content:space-between;gap:8px}
+.mbcp-inbox-row strong{overflow:hidden;color:#1d2939;font-size:13px;text-overflow:ellipsis;white-space:nowrap}
+.mbcp-inbox-row time{flex:0 0 auto;color:#98a2b3;font-size:11px}
+.mbcp-inbox-subject{overflow:hidden;color:#344054;font-size:12px;font-weight:600;text-overflow:ellipsis;white-space:nowrap}
+.mbcp-inbox-excerpt{display:-webkit-box;overflow:hidden;color:#667085;font-size:12px;line-height:1.45;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.mbcp-inbox-card.is-unread .mbcp-inbox-row strong,.mbcp-inbox-card.is-unread .mbcp-inbox-subject{color:#0b1220;font-weight:800}
+.mbcp-inbox-card.is-unread::after{content:"";position:absolute;top:16px;right:12px;width:9px;height:9px;border-radius:50%;background:#3a83f7;box-shadow:0 0 0 3px rgba(58,131,247,.18)}
+.mbcp-inbox-card.is-unread .mbcp-inbox-row time{margin-right:16px}
+.mbcp-inbox-meta{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-top:4px}
+.mbcp-inbox-meta .mbcp-ticket-status{font-size:10px!important;padding:2px 8px!important}
+.mbcp-inbox-waiting{padding:2px 8px;border-radius:99px;background:#fff4e5;color:#b25e09;font-size:10px;font-weight:700}
+.mbcp-inbox-waiting.is-late{background:#fdecec;color:#c0392b}
+.mbcp-inbox .mbcp-ticket-bulk{margin:0;padding:10px 12px;border-top:1px solid #eef1f6}
+.mbcp-inbox.is-loading .mbcp-inbox-panel{opacity:.6}
+.mbcp-inbox-placeholder{margin:auto;display:grid;justify-items:center;gap:8px;padding:30px;color:#98a2b3;text-align:center}
+.mbcp-inbox-placeholder strong{color:#344054;font-size:15px}
+.mbcp-ticket-panel{height:100%;display:flex;flex-direction:column;min-height:0}
+.mbcp-ticket-panel-head{display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid #eef1f6}
+.mbcp-ticket-panel-head .mbcp-ticket-back{display:none}
+.mbcp-ticket-panel-title{flex:1;min-width:0}
+.mbcp-ticket-panel-title span{color:#3a83f7;font-size:11px;font-weight:800;letter-spacing:.04em}
+.mbcp-ticket-panel-title h2{margin:2px 0;overflow:hidden;font-size:17px;text-overflow:ellipsis;white-space:nowrap}
+.mbcp-ticket-panel-title p{margin:0;color:#667085;font-size:12px}
+.mbcp-status-pills{display:inline-flex;padding:3px;border-radius:99px;background:#f2f4f7}
+.mbcp-status-pill{padding:6px 12px;border:0;border-radius:99px;background:transparent;color:#475467;font:inherit;font-size:12px;font-weight:600;cursor:pointer}
+.mbcp-status-pill:hover{color:#1d2939}
+.mbcp-status-pill.is-active{background:#fff;box-shadow:0 1px 3px rgba(16,24,40,.12)}
+.mbcp-status-pill--open.is-active{color:#1766d0}.mbcp-status-pill--in_progress.is-active{color:#b25e09}.mbcp-status-pill--closed.is-active{color:#137a46}
+.mbcp-ticket-customer-toggle{border-bottom:1px solid #eef1f6}
+.mbcp-ticket-customer-toggle summary{padding:9px 16px;color:#3a83f7;font-size:12px;font-weight:700;cursor:pointer}
+.mbcp-ticket-customer-toggle .mbcp-ticket-customer{margin:0 16px 14px}
+.mbcp-chat-thread{flex:1;min-height:0;overflow-y:auto}
+.mbcp-chat-composer{padding:12px 16px;border-top:1px solid #eef1f6;background:#fff}
+.mbcp-chat-composer textarea{width:100%;font:inherit;font-size:14px;min-height:72px;padding:10px 12px;border:1px solid #d5dce8;border-radius:10px;resize:vertical}
+.mbcp-chat-composer textarea:focus{border-color:#3a83f7;box-shadow:0 0 0 3px rgba(58,131,247,.15);outline:0}
+.mbcp-chat-composer-bar{display:flex;align-items:center;gap:10px;margin-top:8px}
+.mbcp-chat-composer-bar small,.mbcp-canned-empty{flex:1;color:#98a2b3;font-size:11px}
+.mbcp-chat-composer-bar select{max-width:220px;min-height:34px;border-radius:8px}
+.mbcp-chat-composer-bar .button-primary{min-height:36px;padding:0 18px;border-radius:8px}
+.mbcp-ticket-live-error{margin:0 0 8px;color:#b42318;font-size:12px}
+@media(max-width:1100px){
+	.mbcp-inbox-grid{grid-template-columns:1fr}
+	.mbcp-inbox-list,.mbcp-inbox-panel{position:relative;top:auto}
+	.mbcp-inbox:not(.has-selected) .mbcp-inbox-panel,.mbcp-inbox.has-selected .mbcp-inbox-list{display:none}
+	.mbcp-ticket-panel-head{flex-wrap:wrap}.mbcp-ticket-panel-head .mbcp-ticket-back{display:inline-block;flex-basis:100%}
+	.mbcp-ticket-panel-title{flex:1 1 calc(100% - 56px)}.mbcp-ticket-panel-title h2{white-space:normal}
+	.mbcp-status-pills{flex:1 1 100%;justify-content:space-between}.mbcp-status-pill{flex:1}
+	.mbcp-chat-composer-bar{flex-wrap:wrap}.mbcp-chat-composer-bar small{flex-basis:100%;order:3}
+	.mbcp-inbox-list,.mbcp-inbox-panel{height:calc(100vh - 170px)}
+}
+
+/* 4.11.1: ένδειξη ωραρίου υποστήριξης. */
+.mbcp-hours-badge{display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px 12px;padding:10px 14px;border:1px solid #d6f0df;border-radius:14px;background:linear-gradient(135deg,#f1fbf5,#ffffff);color:#14532d;text-align:left}
+.mbcp-hours-badge.is-offline{border-color:#fde3c3;background:linear-gradient(135deg,#fff8ef,#ffffff);color:#7a3e05}
+.mbcp-hours-dot{position:relative;flex:0 0 auto;width:12px;height:12px;border-radius:50%;background:#22c55e}
+.mbcp-hours-badge.is-online .mbcp-hours-dot::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid rgba(34,197,94,.45);animation:mbcp-hours-ping 1.8s ease-out infinite}
+.mbcp-hours-badge.is-offline .mbcp-hours-dot{background:#f59e0b}
+.mbcp-hours-copy{display:grid;gap:1px;min-width:0}
+.mbcp-hours-copy strong{font-size:14px;font-weight:800;line-height:1.25}
+.mbcp-hours-copy small{color:inherit;opacity:.82;font-size:12px;line-height:1.35}
+.mbcp-hours-week{flex-basis:100%;margin:0}
+.mbcp-hours-week summary{display:inline-block;color:inherit;font-size:12px;font-weight:700;opacity:.85;cursor:pointer}
+.mbcp-hours-week ul{margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:4px 16px;list-style:none}
+.mbcp-hours-week li{display:flex;justify-content:space-between;gap:8px;padding:3px 0;border-bottom:1px dashed rgba(0,0,0,.08);font-size:12px;color:#344054}
+.mbcp-hours-week li.is-today{font-weight:800;color:#0b1220}
+.mbcp-hours-week p{margin:6px 0 0;font-size:12px;color:#667085}
+.mbcp-hours-badge--admin{padding:6px 12px;border-radius:10px;height:40px;box-sizing:border-box}
+.mbcp-hours-badge--admin .mbcp-hours-copy strong{font-size:12px}.mbcp-hours-badge--admin .mbcp-hours-copy small{font-size:11px}
+.mbcp-support-head .mbcp-hours-badge{margin-top:14px}
+.mbcp-nav-presence{display:inline-block;width:8px;height:8px;margin-left:4px;border-radius:50%;vertical-align:middle;background:#f59e0b}
+.mbcp-nav-presence.is-online{background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.25)}
+@keyframes mbcp-hours-ping{0%{transform:scale(.6);opacity:1}100%{transform:scale(1.5);opacity:0}}
+@media(prefers-reduced-motion:reduce){.mbcp-hours-badge.is-online .mbcp-hours-dot::after{animation:none;opacity:0}}
+.mbcp-hours-settings>label{display:block;margin-bottom:10px}
+.mbcp-hours-table{border-collapse:collapse;margin:4px 0 12px}
+.mbcp-hours-table th,.mbcp-hours-table td{padding:5px 14px 5px 0;text-align:left;font-size:13px}
+.mbcp-hours-table th{color:#667085;font-weight:600}
+.mbcp-hours-table input[type=time]{min-height:30px}
+.mbcp-ticket-type--industry{background:#eaf6ee;color:#1f7a45}
